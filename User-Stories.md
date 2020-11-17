@@ -7,7 +7,7 @@
 4. As a user, I want to see all the tasks that need doing, so that I can help older people in my community.
 
 
-##Backlog:
+## Backlog:
 5. As a user, I want to edit tasks that I have created, so that I can add important information.
 6. As a user, I want to delete tasks that I have created, so that I can remove items I no longer need.
 7. As a user, I want to filter the tasks available, so that I can find tasks suited to my skills.
