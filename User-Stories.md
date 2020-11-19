@@ -9,7 +9,8 @@
 
 
 ## Backlog:
-5. As a user, I want to edit tasks that I have created, so that I can add important information.
-6. As a user, I want to delete tasks that I have created, so that I can remove items I no longer need.
-7. As a user, I want to filter the tasks available, so that I can find tasks suited to my skills.
-8. As a user, I want to login to the app, so that my details are secure.
+6. As a user, I want to edit tasks that I have created, so that I can add important information.
+7. As a user, I want to delete tasks that I have created, so that I can remove items I no longer need.
+8. As a user, I want to filter the tasks available, so that I can find tasks suited to my skills.
+9. As a user, I want to sign up for the app, so that my details are saved for later.
+10. As a user, I want to login to the app, so that my details are secure.
